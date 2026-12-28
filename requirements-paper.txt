@@ -1,0 +1,5 @@
+# Reference numerical environment, not installed by this preparation script.
+# Install the CPU/CUDA torch build appropriate to your system separately.
+torch==2.1.0
+numpy==1.26.3
+opencv-python==4.8.0.76

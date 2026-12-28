@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+data/
+cache/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.npz
+*.npy
+.env
+.env.*

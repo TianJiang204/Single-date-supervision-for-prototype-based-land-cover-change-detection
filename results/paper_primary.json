@@ -1,0 +1,42 @@
+{
+  "scope": "R0 primary run; F1 as fractions; not newly reproduced",
+  "selected_joint_step": 32,
+  "task_parameters": 295398,
+  "rows": [
+    {
+      "dataset": "LEVIR_CD_test128",
+      "windows": 128,
+      "native_f1": 0.615756675373193,
+      "adadpr_f1": 0.620961141304414,
+      "assembled_f1": 0.6209962885520033
+    },
+    {
+      "dataset": "LEVIR_CD_PLUS_test348",
+      "windows": 348,
+      "native_f1": 0.6038607434106312,
+      "adadpr_f1": 0.6154171817030027,
+      "assembled_f1": 0.6153321527554394
+    },
+    {
+      "dataset": "WHU_CD_test744",
+      "windows": 744,
+      "native_f1": 0.6829928820624137,
+      "adadpr_f1": 0.6871808995534083,
+      "assembled_f1": 0.6871940942887634
+    },
+    {
+      "dataset": "HiUCD1544",
+      "windows": 1544,
+      "native_f1": 0.2786020652175935,
+      "adadpr_f1": 0.28518610116477944,
+      "assembled_f1": 0.2852084970517191
+    },
+    {
+      "dataset": "SECOND593",
+      "windows": 593,
+      "native_f1": 0.43207182556965257,
+      "adadpr_f1": 0.4428389029130691,
+      "assembled_f1": 0.4427810602747965
+    }
+  ]
+}

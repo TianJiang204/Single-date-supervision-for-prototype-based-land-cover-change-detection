@@ -1,0 +1,36 @@
+{
+  "comparator_seed": 111501,
+  "large_mask_seed": 90203,
+  "query_seeds": [
+    110201,
+    110202
+  ],
+  "projection_seeds": [
+    120201,
+    120202
+  ],
+  "common_steps": [
+    192,
+    384,
+    576,
+    768
+  ],
+  "footprint_steps": 1115,
+  "query_steps": 512,
+  "projection_steps": 192,
+  "joint_steps": [
+    32,
+    96
+  ],
+  "primary_selected_joint_step": 32,
+  "small_component_retention": 0.99,
+  "maximum_fpr_increase": 0.0015,
+  "angle_degrees": {
+    "LEVIR_CD_test128": 145,
+    "LEVIR_CD_PLUS_test348": 145,
+    "WHU_CD_test744": 125,
+    "HiUCD1544": 145,
+    "SECOND593": 145
+  },
+  "target_test_used_for_checkpoint_selection": false
+}

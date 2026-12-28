@@ -1,0 +1,26 @@
+{
+  "status": "Not included in this source-only preparation",
+  "model_identity": "stage12-07-progressive-joint32",
+  "files": {
+    "joint_120201_110201_032.pt": {
+      "sha256": "82bbc836a88d2a00a8417c8c103e40d7f9215020333b4c0e8bb71cfd9b63c589",
+      "parameters": 295398,
+      "step": 32
+    },
+    "joint_120201_110202_032.pt": {
+      "sha256": "44ba58d63a2403c1e197e6ffbbd0c439370693ffb075f8d399272603683f10b5",
+      "parameters": 295398,
+      "step": 32
+    },
+    "joint_120202_110201_032.pt": {
+      "sha256": "c2bc04dccdc89ebd98aa491b6e7ac4731aee17c223763e178cef690a9de7cce9",
+      "parameters": 295398,
+      "step": 32
+    },
+    "joint_120202_110202_032.pt": {
+      "sha256": "ed6da569eef22a758f8051e8bfbc2df7df93f01dcc5dcd85b6e2001503fb58a1",
+      "parameters": 295398,
+      "step": 32
+    }
+  }
+}
